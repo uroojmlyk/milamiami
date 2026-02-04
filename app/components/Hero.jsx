@@ -179,7 +179,7 @@ export default function Hero() {
                 <button className="px-8 py-4 bg-black text-white font-sans text-sm tracking-wider hover:bg-gray-800 transition-all duration-300 transform hover:scale-105">
                   VIEW OUR MENU
                 </button>
-                <button className="px-8 py-4 border-2 border-black text-black font-sans text-sm tracking-widest hover:bg-black hover:text-white transition-all duration-300 transform hover:scale-105">
+                <button className="px-8 py-4 border-2 border-black text-black font-sans text-sm tracking-wider hover:bg-black hover:text-white transition-all duration-300 transform hover:scale-105">
                   BOOK A TABLE
                 </button>
               </div>
@@ -327,140 +327,15 @@ export default function Hero() {
           </div>
         </div>
       </section>
-
-      {/* Welcome to Miami Section with Fixed Background */}
-      <section className="relative min-h-screen overflow-hidden">
-        {/* Fixed Background Image with Parallax Effect */}
-        <div className="fixed inset-0 z-0">
-          <div 
-            className="absolute inset-0 bg-cover bg-center bg-fixed"
-            style={{ 
-              backgroundImage: `url('https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?ixlib=rb-4.0.3&auto=format&fit=crop&w=2070&q=80')`
-            }}
-          />
-          {/* Overlay for better text readability */}
-          <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/40 to-black/20"></div>
-        </div>
-        
-        {/* Content Container - This will scroll over the fixed background */}
-        <div className="relative z-10 min-h-screen flex items-center justify-center">
-          <div className="max-w-6xl mx-auto px-4 py-32 md:py-40">
-            <div className="bg-white/10 backdrop-blur-sm border border-white/20 rounded-3xl p-8 md:p-16 shadow-2xl">
-              <div className="text-center mb-12">
-                <h2 className="text-5xl md:text-7xl lg:text-8xl font-serif text-white mb-6 tracking-tight">
-                  Welcome to <span className="text-amber-300">MILA</span> Miami
-                </h2>
-                <div className="h-1 w-32 bg-gradient-to-r from-amber-400 to-rose-400 mx-auto mb-8"></div>
-              </div>
-              
-              <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-                {/* Left Content */}
-                <div className="space-y-8">
-                  <p className="text-lg md:text-xl font-sans text-white/90 leading-relaxed tracking-wide">
-                    A luxury boutique hotel experience in the heart of Miami. Where modern design meets timeless elegance and exceptional service.
-                  </p>
-                  
-                  <div className="space-y-6">
-                    <div className="flex items-start space-x-4">
-                      <div className="flex-shrink-0 mt-1">
-                        <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
-                      </div>
-                      <p className="text-white/80 font-sans">
-                        Experience unparalleled comfort in our meticulously designed rooms and suites
-                      </p>
-                    </div>
-                    
-                    <div className="flex items-start space-x-4">
-                      <div className="flex-shrink-0 mt-1">
-                        <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
-                      </div>
-                      <p className="text-white/80 font-sans">
-                        Culinary excellence with panoramic views of Miami at our award-winning restaurants
-                      </p>
-                    </div>
-                    
-                    <div className="flex items-start space-x-4">
-                      <div className="flex-shrink-0 mt-1">
-                        <div className="w-2 h-2 bg-amber-400 rounded-full"></div>
-                      </div>
-                      <p className="text-white/80 font-sans">
-                        Rejuvenate your senses with our world-class spa treatments and wellness facilities
-                      </p>
-                    </div>
-                  </div>
-                  
-                  <div className="pt-6">
-                    <button className="px-10 py-4 bg-white text-black font-sans text-sm tracking-widest hover:bg-gray-100 transition-all duration-300 transform hover:scale-105 shadow-lg">
-                      EXPLORE OUR SUITES
-                    </button>
-                  </div>
-                </div>
-                
-                {/* Right Content - Stats */}
-                <div className="bg-black/40 backdrop-blur-md rounded-2xl p-8 border border-white/10">
-                  <h3 className="text-2xl font-serif text-white mb-8 text-center tracking-wide">
-                    Experience Excellence
-                  </h3>
-                  
-                  <div className="grid grid-cols-2 gap-6">
-                    <div className="text-center p-6 bg-white/5 rounded-xl hover:bg-white/10 transition-colors duration-300">
-                      <div className="text-4xl font-serif text-amber-300 mb-2">50+</div>
-                      <p className="text-sm font-sans text-white/80 tracking-wider">LUXURY SUITES</p>
-                    </div>
-                    
-                    <div className="text-center p-6 bg-white/5 rounded-xl hover:bg-white/10 transition-colors duration-300">
-                      <div className="text-4xl font-serif text-amber-300 mb-2">24/7</div>
-                      <p className="text-sm font-sans text-white/80 tracking-wider">CONCIERGE</p>
-                    </div>
-                    
-                    <div className="text-center p-6 bg-white/5 rounded-xl hover:bg-white/10 transition-colors duration-300">
-                      <div className="text-4xl font-serif text-amber-300 mb-2">4</div>
-                      <p className="text-sm font-sans text-white/80 tracking-wider">RESTAURANTS</p>
-                    </div>
-                    
-                    <div className="text-center p-6 bg-white/5 rounded-xl hover:bg-white/10 transition-colors duration-300">
-                      <div className="text-4xl font-serif text-amber-300 mb-2">∞</div>
-                      <p className="text-sm font-sans text-white/80 tracking-wider">MEMORIES</p>
-                    </div>
-                  </div>
-                  
-                  <div className="mt-8 pt-8 border-t border-white/10">
-                    <p className="text-center text-white/70 font-sans text-sm italic tracking-wide">
-                      "Where every moment becomes a cherished memory"
-                    </p>
-                  </div>
-                </div>
-              </div>
-              
-              {/* Bottom CTA */}
-              <div className="mt-16 text-center">
-                <p className="text-white/80 font-sans text-lg mb-8 max-w-2xl mx-auto tracking-wide">
-                  Discover the art of luxury living in the vibrant heart of Miami Beach
-                </p>
-                
-                <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                  <button className="px-10 py-4 bg-gradient-to-r from-amber-500 to-amber-600 text-white font-sans text-sm tracking-widest hover:from-amber-600 hover:to-amber-700 transition-all duration-300 transform hover:scale-105 shadow-lg rounded-full">
-                    BOOK YOUR STAY
-                  </button>
-                  <button className="px-10 py-4 border-2 border-white text-white font-sans text-sm tracking-widest hover:bg-white hover:text-black transition-all duration-300 transform hover:scale-105 rounded-full">
-                    VIRTUAL TOUR
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-        
-        {/* Scroll Indicator for this section */}
-        <div className="absolute bottom-8 left-1/2 transform -translate-x-1/2 z-20">
-          <div className="text-center">
-            <p className="text-white/60 font-sans text-xs tracking-widest mb-2">SCROLL TO CONTINUE</p>
-            <div className="w-6 h-10 border-2 border-white/40 rounded-full flex justify-center mx-auto">
-              <div className="w-1 h-3 bg-white/60 rounded-full mt-2 animate-pulse"></div>
-            </div>
-          </div>
-        </div>
-      </section>
     </>
   );
-}
+} 
+
+
+
+
+
+
+
+
+
